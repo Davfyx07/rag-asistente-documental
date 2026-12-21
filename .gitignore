@@ -1,0 +1,19 @@
+# Entorno virtual
+venv/
+.venv/
+
+.env
+activar.md
+GUIA_ESTUDIO_RAG.md
+actividad/
+# Base de datos vectorial generada localmente
+chroma_db/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos de sistema/editor
+.DS_Store
+Thumbs.db

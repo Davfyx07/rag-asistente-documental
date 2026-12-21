@@ -1,0 +1,58 @@
+MANUAL DE MESA DE AYUDA Y SOPORTE TI - ANDESCLOUD SOLUTIONS
+Version: 3.1 | Actualizado: Marzo 2026 | Area: Tecnologia y Sistemas
+
+1. CANALES OFICIALES DE ATENCION
+Para garantizar trazabilidad y tiempos de respuesta medibles, toda solicitud tecnica debe radicarse por alguno de los canales oficiales:
+- Portal de tickets: https://soporte.andescloud.internal
+- Correo electronico: soporte@andescloud.co
+- Canal urgente en Slack: #soporte-ti (solo para bloqueos de trabajo o incidentes criticos).
+
+Horario de atencion estandar: lunes a viernes de 7:30 a.m. a 6:30 p.m. (hora Colombia).
+Guardia fuera de horario (24/7): exclusivamente para incidentes de severidad P1 que afecten servidores en produccion o a clientes activos.
+
+2. NIVELES DE SEVERIDAD Y TIEMPOS DE RESPUESTA (SLA)
+- Severidad P1 (Critico): caida total de servicio en produccion, brecha de seguridad confirmada o bloqueo masivo de mas de 10 usuarios.
+  * Primera respuesta: maximo 15 minutos.
+  * Objetivo de resolucion o mitigacion: maximo 2 horas.
+- Severidad P2 (Alto): fallo importante en una herramienta critica sin alternativa inmediata (por ejemplo, VPN caida o acceso bloqueado para un equipo completo).
+  * Primera respuesta: maximo 1 hora.
+  * Objetivo de resolucion: maximo 8 horas laborales.
+- Severidad P3 (Normal): solicitudes individuales como instalacion de software autorizado, cambio de mouse, configuracion de correo o acceso a carpetas.
+  * Primera respuesta: maximo 4 horas laborales.
+  * Objetivo de resolucion: maximo 2 dias habiles.
+- Severidad P4 (Bajo / Consulta): preguntas generales, mejoras menores o solicitud de nuevo monitor secundario.
+  * Primera respuesta: maximo 1 dia habil.
+  * Objetivo de resolucion: maximo 5 dias habiles.
+
+3. GESTION DE CONTRASENAS Y AUTENTICACION MULTIFACTOR (MFA)
+Todas las cuentas corporativas (correo, Git, AWS, VPN y portal interno) exigen autenticacion multifactor (MFA) mediante aplicacion autenticadora (no se permite SMS como unico metodo principal).
+
+Reglas de contrasenas:
+- Longitud minima: 14 caracteres combinando mayusculas, minusculas, numeros y simbolos.
+- No se permite reutilizar las ultimas 10 contrasenas.
+- Esta estrictamente prohibido compartir contrasenas por Slack, correo, notas adhesivas o documentos compartidos.
+
+Si olvidaste tu contrasena:
+1. Ingresa al portal de autoservicio `https://clave.andescloud.internal`.
+2. Valida tu identidad con tu segundo factor (MFA).
+3. Define una nueva clave siguiendo las reglas de complejidad.
+4. Si tambien perdiste acceso al MFA (por ejemplo, cambio o perdida de celular), debes escribir a soporte@andescloud.co desde tu correo personal registrado y agendar una videollamada de 5 minutos con verificacion de documento de identidad.
+
+4. PRESTAMO, MANTENIMIENTO Y REEMPLAZO DE EQUIPOS
+La vida util estandar de un portatil corporativo es de 36 meses. Pasado ese tiempo, TI contacta al colaborador para programar la migracion de datos y renovacion del equipo.
+
+Si tu computador presenta lentitud severa, bateria danada o problemas de pantalla:
+- Abre un ticket P3 adjuntando una breve descripcion y capturas del error si aplica.
+- Si la reparacion tarda mas de 24 horas, TI entregara un equipo de prestamo preconfigurado para no detener tus actividades.
+- Antes de devolver un equipo prestado, el usuario no debe borrar archivos del servidor ni instalar software pirata.
+
+5. SOFTWARE AUTORIZADO Y SOLICITUDES DE LICENCIAS
+Para proteger la seguridad corporativa, solo esta permitido instalar aplicaciones del catalogo aprobado (VS Code, Docker Desktop, Postman, Slack, Zoom, LibreOffice/Office 365, navegador Chrome o Firefox actualizado).
+
+Si un desarrollador o analista necesita una herramienta nueva o licencia paga, debe crear un ticket P3 indicando: nombre de la herramienta, caso de uso, costo aproximado y aprobacion por escrito del lider tecnico. El equipo de Seguridad evaluara la licencia en un plazo maximo de 3 dias habiles.
+
+6. ROBO O PERDIDA DE DISPOSITIVO
+En caso de robo o perdida del portatil o telefono corporativo:
+1. Reportar en menos de 12 horas al canal #soporte-ti o al telefono de guardia (+57 601 555 0199).
+2. TI procedera de inmediato a revocar sesiones activas, cambiar credenciales de VPN y ejecutar el borrado remoto del dispositivo.
+3. Si el hecho involucra robo, el colaborador debe adjuntar la denuncia formal en el ticket para gestion del seguro corporativo.

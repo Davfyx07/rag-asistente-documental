@@ -1,0 +1,49 @@
+GUIA DE TRABAJO REMOTO, MODALIDAD HIBRIDA Y HORARIOS - ANDESCLOUD SOLUTIONS
+Version: 1.8 | Vigencia: 2026 | Area: Operaciones y Talento Humano
+
+1. PROPOSITO
+Esta guia define como funciona la modalidad de trabajo hibrido y remoto en AndesCloud Solutions. Busca dar flexibilidad para conciliar la vida personal y laboral, manteniendo una comunicacion clara, entregas puntuales y una colaboracion efectiva entre equipos distribuidos.
+
+2. MODALIDAD HIBRIDA SEMANAL
+Los colaboradores con sede en Bogota y Medellin trabajan bajo un esquema hibrido compuesto por:
+- 3 dias presenciales en oficina (por regla general: martes, miercoles y jueves).
+- 2 dias de trabajo remoto (lunes y viernes).
+
+Los equipos cuyo trabajo es 100% remoto por contrato (roles regionales o fuera de ciudad sede) deben conectarse a las ceremonias sincronas definidas por su lider y asistir presencialmente al menos a dos encuentros trimestrales de integracion cuando la empresa cubra los gastos de desplazamiento.
+
+3. HORARIOS LABORALES Y FLEXIBILIDAD
+La jornada laboral estandar es de 40 horas semanales (8 horas diarias de lunes a viernes).
+- Horario base de referencia: 8:00 a.m. a 5:00 p.m. (incluye 1 hora de almuerzo).
+- Horario flexible permitido: el colaborador puede iniciar entre las 7:00 a.m. y las 9:30 a.m., ajustando su hora de salida proporcionalmente.
+- Franja obligatoria de colaboracion (Core Hours): entre las 9:30 a.m. y las 3:30 p.m. todos los miembros deben estar disponibles en Slack y correo para reuniones, revisiones tecnicas y soporte a clientes.
+
+Se prohibe agendar reuniones recurrentes de equipo entre las 12:30 p.m. y la 1:30 p.m. para respetar el espacio de almuerzo.
+
+4. REGLAS DE COMUNICACION Y DISPONIBILIDAD
+Cuando un colaborador trabaje en remoto debe mantener actualizado su estado en Slack:
+- "En reunion" o "Concentracion profunda" cuando no pueda responder de inmediato.
+- "En almuerzo" durante su descanso.
+- "Fuera de oficina / Vacaciones" con la fecha de regreso y el nombre de la persona de respaldo.
+
+Nota importante: el trabajo remoto NO reemplaza las vacaciones ni los permisos medicos. Si un colaborador necesita desconectarse mas de 2 horas continuas durante la franja obligatoria, debe solicitar permiso a su lider directo conforme a la politica de Talento Humano y registrar la ausencia si corresponde.
+
+5. TRABAJO DESDE OTRA CIUDAD O PAIS (WORKATION)
+Los colaboradores con mas de 6 meses de antiguedad pueden solicitar trabajar desde otra ciudad o pais hasta por 20 dias habiles al ano, divididos en maximo 2 periodos. Para aprobarlo:
+- Debe solicitarse con 20 dias calendario de anticipacion.
+- Se requiere conexion estable a internet (minimo 30 Mbps de bajada) y un espacio silencioso para llamadas.
+- Si existe cambio de zona horaria, el colaborador debe garantizar al menos 5 horas diarias de solapamiento con las Core Hours de Colombia.
+- La seguridad de la informacion aplica igual: uso obligatorio de VPN corporativa y prohibicion de redes Wi-Fi publicas sin proteccion.
+
+6. EQUIPAMIENTO Y ERGONOMIA
+La empresa entrega a cada persona:
+- Computador portatil corporativo con cargador.
+- Monitor externo de 24 pulgadas (bajo solicitud para modalidad remota).
+- Diadema con cancelacion de ruido y soporte ergonomico para portatil.
+
+El colaborador es responsable del cuidado fisico del equipo y de reportar cualquier dano, perdida o robo en menos de 12 horas a la mesa de soporte TI (`soporte@andescloud.co`).
+
+7. DESCONEXION LABORAL
+AndesCloud Solutions respeta el derecho a la desconexion digital. No se exige responder mensajes ni correos fuera del horario laboral, fines de semana ni durante periodos de vacaciones aprobados, salvo en incidentes criticos de produccion (severidad P1) para quienes esten formalmente asignados al turno de guardia remunerado.
+
+8. REVISIONES Y EXCEPCIONES
+Cualquier cambio temporal en los dias presenciales (por citas medicas, mantenimiento en casa o condiciones climaticas) puede acordarse directamente con el lider del equipo por Slack con al menos 24 horas de aviso, sin necesidad de tramite formal ante Talento Humano.

@@ -1,0 +1,587 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R ] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 2984 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 1 de 6) Tj
+/F2 15 Tf
+1 0 0 1 54 775 Tm
+(Política de Seguridad de la Información y Protección de) Tj
+/F2 15 Tf
+1 0 0 1 54 751 Tm
+(Datos — AndesCloud Solutions) Tj
+/F1 9 Tf
+1 0 0 1 54 727 Tm
+(Código: SEC-POL-001 | Versión: 4.0 | Vigencia: 2026 | Clasificación: Interno |) Tj
+/F1 9 Tf
+1 0 0 1 54 708 Tm
+(Área: Seguridad TI) Tj
+/F2 12 Tf
+1 0 0 1 54 643 Tm
+(1. Propósito, Alcance y Responsabilidades) Tj
+/F1 10 Tf
+1 0 0 1 54 620 Tm
+(La información de nuestros clientes, empleados y procesos constituye uno de los) Tj
+/F1 10 Tf
+1 0 0 1 54 603 Tm
+(activos más valiosos de AndesCloud Solutions. Esta política establece los controles) Tj
+/F1 10 Tf
+1 0 0 1 54 586 Tm
+(obligatorios para proteger su confidencialidad, integridad y disponibilidad frente a) Tj
+/F1 10 Tf
+1 0 0 1 54 569 Tm
+(amenazas internas, ciberataques, pérdidas accidentales o accesos no autorizados.) Tj
+/F1 10 Tf
+1 0 0 1 54 533 Tm
+(El cumplimiento es obligatorio para todos los colaboradores con contrato laboral,) Tj
+/F1 10 Tf
+1 0 0 1 54 516 Tm
+(directivos, practicantes, contratistas y proveedores externos que accedan a) Tj
+/F1 10 Tf
+1 0 0 1 54 499 Tm
+(infraestructura, código fuente, repositorios documentales o datos administrados por) Tj
+/F1 10 Tf
+1 0 0 1 54 482 Tm
+(la compañía, independientemente de si trabajan desde oficina, casa o en modalidad) Tj
+/F1 10 Tf
+1 0 0 1 54 465 Tm
+(workation.) Tj
+/F1 10 Tf
+1 0 0 1 54 429 Tm
+(Todos los nuevos ingresos deben leer esta política durante su primera semana de) Tj
+/F1 10 Tf
+1 0 0 1 54 412 Tm
+(onboarding y completar anualmente el curso obligatorio de concientización en) Tj
+/F1 10 Tf
+1 0 0 1 54 395 Tm
+(ciberseguridad.) Tj
+/F2 12 Tf
+1 0 0 1 54 338 Tm
+(2. Clasificación de la Información) Tj
+/F1 10 Tf
+1 0 0 1 54 315 Tm
+(Todo archivo, documento, correo, base de datos o mensaje generado en AndesCloud) Tj
+/F1 10 Tf
+1 0 0 1 54 298 Tm
+(Solutions debe tratarse según uno de los cuatro niveles de clasificación:) Tj
+/F1 10 Tf
+1 0 0 1 54 262 Tm
+(- Público: información expresamente aprobada por Dirección o Mercadeo para difusión) Tj
+/F1 10 Tf
+1 0 0 1 54 245 Tm
+(externa, como publicaciones del blog corporativo, sitio web, comunicados de prensa y) Tj
+/F1 10 Tf
+1 0 0 1 54 228 Tm
+(casos de éxito autorizados por el cliente.) Tj
+/F1 10 Tf
+1 0 0 1 54 192 Tm
+(- Interno: documentos operativos destinados exclusivamente al uso de colaboradores) Tj
+/F1 10 Tf
+1 0 0 1 54 175 Tm
+(\(manuales de onboarding, guías de trabajo remoto, calendario de eventos,) Tj
+/F1 10 Tf
+1 0 0 1 54 158 Tm
+(organigrama\). No deben publicarse en foros externos ni enviarse fuera del dominio) Tj
+/F1 10 Tf
+1 0 0 1 54 141 Tm
+(sin autorización.) Tj
+/F1 10 Tf
+1 0 0 1 54 105 Tm
+(- Confidencial: código fuente propietario, contratos comerciales, propuestas) Tj
+/F1 10 Tf
+1 0 0 1 54 88 Tm
+(económicas, datos financieros, arquitecturas de clientes y registros de nómina o) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3204 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 2 de 6) Tj
+/F1 10 Tf
+1 0 0 1 54 775 Tm
+(desempeño. Exige almacenamiento en plataformas aprobadas, cifrado en tránsito y) Tj
+/F1 10 Tf
+1 0 0 1 54 758 Tm
+(acceso restringido por rol.) Tj
+/F1 10 Tf
+1 0 0 1 54 722 Tm
+(- Restringido: credenciales maestras, llaves privadas SSH, tokens de API, secretos) Tj
+/F1 10 Tf
+1 0 0 1 54 705 Tm
+(de producción, bases de datos completas de clientes y datos personales sensibles. Su) Tj
+/F1 10 Tf
+1 0 0 1 54 688 Tm
+(exposición accidental se considera un incidente de severidad crítica \(P1\).) Tj
+/F2 12 Tf
+1 0 0 1 54 631 Tm
+(3. Gestión de Identidades, Contraseñas y MFA) Tj
+/F1 10 Tf
+1 0 0 1 54 608 Tm
+(El control de acceso se rige por dos principios fundamentales: mínimo privilegio) Tj
+/F1 10 Tf
+1 0 0 1 54 591 Tm
+(\(cada usuario solo accede a lo indispensable para su función\) y separación de) Tj
+/F1 10 Tf
+1 0 0 1 54 574 Tm
+(funciones \(ninguna persona debe poder aprobar y desplegar cambios críticos en) Tj
+/F1 10 Tf
+1 0 0 1 54 557 Tm
+(producción sin revisión independiente\).) Tj
+/F1 10 Tf
+1 0 0 1 54 521 Tm
+(Toda cuenta corporativa —incluyendo correo, Slack, Git, AWS, VPN, portales) Tj
+/F1 10 Tf
+1 0 0 1 54 504 Tm
+(administrativos y herramientas de soporte— debe protegerse con autenticación) Tj
+/F1 10 Tf
+1 0 0 1 54 487 Tm
+(multifactor \(MFA\) mediante aplicación autenticadora \(TOTP\) o llave física de) Tj
+/F1 10 Tf
+1 0 0 1 54 470 Tm
+(seguridad. El uso de mensajes SMS como único segundo factor no está permitido para) Tj
+/F1 10 Tf
+1 0 0 1 54 453 Tm
+(cuentas técnicas ni administrativas.) Tj
+/F1 10 Tf
+1 0 0 1 54 417 Tm
+(Las contraseñas deben tener mínimo 14 caracteres combinando mayúsculas, minúsculas,) Tj
+/F1 10 Tf
+1 0 0 1 54 400 Tm
+(números y símbolos, no reutilizar las últimas 10 claves ni guardarse en archivos de) Tj
+/F1 10 Tf
+1 0 0 1 54 383 Tm
+(texto plano, notas adhesivas o chats. Para gestionarlas debe emplearse el gestor) Tj
+/F1 10 Tf
+1 0 0 1 54 366 Tm
+(corporativo de contraseñas autorizado por TI.) Tj
+/F2 12 Tf
+1 0 0 1 54 309 Tm
+(4. Ciclo de Vida de Accesos \(Altas, Cambios y Bajas\)) Tj
+/F1 10 Tf
+1 0 0 1 54 286 Tm
+(Alta de personal: los accesos iniciales se provisionan mediante ticket aprobado por) Tj
+/F1 10 Tf
+1 0 0 1 54 269 Tm
+(el líder de la célula y nunca por solicitudes informales en mensajería. Los permisos) Tj
+/F1 10 Tf
+1 0 0 1 54 252 Tm
+(elevados sobre producción requieren justificación documentada y aprobación de) Tj
+/F1 10 Tf
+1 0 0 1 54 235 Tm
+(Seguridad.) Tj
+/F1 10 Tf
+1 0 0 1 54 199 Tm
+(Cambio de rol o proyecto: cuando un colaborador cambia de célula, se revocan los) Tj
+/F1 10 Tf
+1 0 0 1 54 182 Tm
+(permisos del proyecto anterior en un plazo máximo de 2 días hábiles antes de) Tj
+/F1 10 Tf
+1 0 0 1 54 165 Tm
+(finalizar la transición.) Tj
+/F1 10 Tf
+1 0 0 1 54 129 Tm
+(Baja o desvinculación: ante la terminación de un contrato, Seguridad TI revoca todos) Tj
+/F1 10 Tf
+1 0 0 1 54 112 Tm
+(los accesos a correo, Git, VPN, nube y herramientas de clientes el mismo día) Tj
+/F1 10 Tf
+1 0 0 1 54 95 Tm
+(efectivo de retiro, además de coordinar la devolución del computador portátil y) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2864 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 3 de 6) Tj
+/F1 10 Tf
+1 0 0 1 54 775 Tm
+(tokens físicos.) Tj
+/F1 10 Tf
+1 0 0 1 54 739 Tm
+(Auditoría periódica: cada trimestre, los líderes técnicos revisan junto con) Tj
+/F1 10 Tf
+1 0 0 1 54 722 Tm
+(Seguridad la lista de usuarios activos en bases de datos y cuentas cloud para) Tj
+/F1 10 Tf
+1 0 0 1 54 705 Tm
+(eliminar cuentas huérfanas o privilegios innecesarios.) Tj
+/F2 12 Tf
+1 0 0 1 54 648 Tm
+(5. Uso Obligatorio de VPN y Seguridad en Redes) Tj
+/F1 10 Tf
+1 0 0 1 54 625 Tm
+(Al conectarse desde fuera de las oficinas de Bogotá o Medellín —ya sea desde casa,) Tj
+/F1 10 Tf
+1 0 0 1 54 608 Tm
+(hoteles, cafeterías, aeropuertos o durante periodos de workation—, el colaborador) Tj
+/F1 10 Tf
+1 0 0 1 54 591 Tm
+(debe activar la VPN corporativa antes de acceder a servidores internos, repositorios) Tj
+/F1 10 Tf
+1 0 0 1 54 574 Tm
+(privados, bases de datos o consolas en la nube.) Tj
+/F1 10 Tf
+1 0 0 1 54 538 Tm
+(Está estrictamente prohibido utilizar redes Wi-Fi públicas abiertas \(sin contraseña) Tj
+/F1 10 Tf
+1 0 0 1 54 521 Tm
+(o con cifrado débil\) para transferir archivos confidenciales, atender sesiones de) Tj
+/F1 10 Tf
+1 0 0 1 54 504 Tm
+(clientes con pantalla compartida sensible o ejecutar despliegues en ambientes de) Tj
+/F1 10 Tf
+1 0 0 1 54 487 Tm
+(producción. En caso de inestabilidad de la VPN, se debe abrir un ticket P2 en la) Tj
+/F1 10 Tf
+1 0 0 1 54 470 Tm
+(mesa de soporte TI.) Tj
+/F2 12 Tf
+1 0 0 1 54 413 Tm
+(6. Seguridad de Equipos y Dispositivos Corporativos) Tj
+/F1 10 Tf
+1 0 0 1 54 390 Tm
+(Los computadores portátiles entregados por AndesCloud Solutions cuentan con cifrado) Tj
+/F1 10 Tf
+1 0 0 1 54 373 Tm
+(completo de disco \(BitLocker o FileVault\), antivirus administrado \(EDR\), bloqueo) Tj
+/F1 10 Tf
+1 0 0 1 54 356 Tm
+(automático de pantalla tras 5 minutos de inactividad y política de actualizaciones) Tj
+/F1 10 Tf
+1 0 0 1 54 339 Tm
+(obligatorias del sistema operativo.) Tj
+/F1 10 Tf
+1 0 0 1 54 303 Tm
+(- No se permite desactivar el antivirus, el firewall local ni el cifrado de disco.) Tj
+/F1 10 Tf
+1 0 0 1 54 267 Tm
+(- Solo puede instalarse software incluido en el catálogo aprobado por Soporte TI.) Tj
+/F1 10 Tf
+1 0 0 1 54 231 Tm
+(- No se permite conectar memorias USB desconocidas ni utilizar computadores) Tj
+/F1 10 Tf
+1 0 0 1 54 214 Tm
+(personales para descargar bases de datos de clientes o código clasificado como) Tj
+/F1 10 Tf
+1 0 0 1 54 197 Tm
+(Confidencial.) Tj
+/F1 10 Tf
+1 0 0 1 54 161 Tm
+(- En caso de robo o pérdida del equipo, el colaborador debe reportarlo en menos de) Tj
+/F1 10 Tf
+1 0 0 1 54 144 Tm
+(12 horas a #soporte-ti \(o de forma inmediata si tenía sesiones críticas abiertas\)) Tj
+/F1 10 Tf
+1 0 0 1 54 127 Tm
+(para activar el borrado remoto y la rotación de credenciales.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2923 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 4 de 6) Tj
+/F2 12 Tf
+1 0 0 1 54 775 Tm
+(7. Prevención de Phishing, Malware e Ingeniería Social) Tj
+/F1 10 Tf
+1 0 0 1 54 752 Tm
+(La ingeniería social y el phishing representan la principal causa de intrusión en) Tj
+/F1 10 Tf
+1 0 0 1 54 735 Tm
+(empresas modernas. Todo colaborador debe aplicar una pausa de verificación antes de) Tj
+/F1 10 Tf
+1 0 0 1 54 718 Tm
+(abrir enlaces, descargar archivos adjuntos o ejecutar instrucciones urgentes) Tj
+/F1 10 Tf
+1 0 0 1 54 701 Tm
+(enviadas por correo o chat:) Tj
+/F1 10 Tf
+1 0 0 1 54 665 Tm
+(1. Verifica el dominio completo del remitente letra por letra \(por ejemplo, cuidado) Tj
+/F1 10 Tf
+1 0 0 1 54 648 Tm
+(con dominios engañosos como andescl0ud.co o andescloud-soporte.net\).) Tj
+/F1 10 Tf
+1 0 0 1 54 612 Tm
+(2. Desconfía de mensajes que exijan urgencia extrema, amenacen con suspender tu) Tj
+/F1 10 Tf
+1 0 0 1 54 595 Tm
+(cuenta en horas o soliciten pagos inesperados y códigos MFA.) Tj
+/F1 10 Tf
+1 0 0 1 54 559 Tm
+(3. Nunca ingreses tu contraseña corporativa en formularios abiertos desde enlaces) Tj
+/F1 10 Tf
+1 0 0 1 54 542 Tm
+(recibidos si no verificaste primero la URL oficial.) Tj
+/F1 10 Tf
+1 0 0 1 54 506 Tm
+(4. Ante cualquier duda, no reenvíes el archivo a compañeros: usa el botón 'Reportar) Tj
+/F1 10 Tf
+1 0 0 1 54 489 Tm
+(phishing' o escribe directamente a seguridad@andescloud.co.) Tj
+/F2 12 Tf
+1 0 0 1 54 432 Tm
+(8. Seguridad en Desarrollo de Software y Repositorios) Tj
+/F1 10 Tf
+1 0 0 1 54 409 Tm
+(En nuestros proyectos de ingeniería aplicamos prácticas de seguridad desde el diseño) Tj
+/F1 10 Tf
+1 0 0 1 54 392 Tm
+(\(DevSecOps\) para evitar vulnerabilidades antes de llegar a producción:) Tj
+/F1 10 Tf
+1 0 0 1 54 356 Tm
+(- Prohibición absoluta de subir claves, tokens, archivos .env o certificados) Tj
+/F1 10 Tf
+1 0 0 1 54 339 Tm
+(privados a Git. Solo se versionan plantillas sin valores reales como .env.example.) Tj
+/F1 10 Tf
+1 0 0 1 54 303 Tm
+(- Escaneo automático de secretos y dependencias vulnerables dentro de los pipelines) Tj
+/F1 10 Tf
+1 0 0 1 54 286 Tm
+(de integración continua \(CI\).) Tj
+/F1 10 Tf
+1 0 0 1 54 250 Tm
+(- Validación de entradas en todas las APIs para prevenir ataques comunes como) Tj
+/F1 10 Tf
+1 0 0 1 54 233 Tm
+(inyección SQL, XSS, SSRF o path traversal en carga de archivos \(sanitizando siempre) Tj
+/F1 10 Tf
+1 0 0 1 54 216 Tm
+(el nombre del archivo\).) Tj
+/F1 10 Tf
+1 0 0 1 54 180 Tm
+(- Separación estricta entre ambientes de desarrollo, pruebas \(staging\) y producción;) Tj
+/F1 10 Tf
+1 0 0 1 54 163 Tm
+(nunca deben utilizarse datos reales sin anonimizar en entornos locales de prueba.) Tj
+/F2 12 Tf
+1 0 0 1 54 106 Tm
+(9. Uso Seguro de Herramientas de IA y Proveedores Externos) Tj
+/F1 10 Tf
+1 0 0 1 54 83 Tm
+(Cuando se integren APIs de modelos de lenguaje o asistentes de IA en proyectos) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3125 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 5 de 6) Tj
+/F1 10 Tf
+1 0 0 1 54 775 Tm
+(internos o de clientes, se deben evaluar los términos de privacidad y retención de) Tj
+/F1 10 Tf
+1 0 0 1 54 758 Tm
+(datos del proveedor. Queda prohibido compartir información Confidencial o) Tj
+/F1 10 Tf
+1 0 0 1 54 741 Tm
+(Restringida en servicios gratuitos que entrenen modelos con los prompts del usuario.) Tj
+/F1 10 Tf
+1 0 0 1 54 705 Tm
+(En prototipos locales de aprendizaje o pruebas internas \(por ejemplo, sistemas RAG) Tj
+/F1 10 Tf
+1 0 0 1 54 688 Tm
+(que corren con Ollama y bases vectoriales locales como ChromaDB\), los archivos .env) Tj
+/F1 10 Tf
+1 0 0 1 54 671 Tm
+(y los directorios persistentes con índices locales deben excluirse siempre del) Tj
+/F1 10 Tf
+1 0 0 1 54 654 Tm
+(repositorio mediante .gitignore.) Tj
+/F2 12 Tf
+1 0 0 1 54 597 Tm
+(10. Respaldos \(Backups\) y Continuidad del Negocio) Tj
+/F1 10 Tf
+1 0 0 1 54 574 Tm
+(Los sistemas productivos administrados por AndesCloud Solutions cuentan con una) Tj
+/F1 10 Tf
+1 0 0 1 54 557 Tm
+(estrategia de respaldo verificable orientada a minimizar la pérdida de datos ante) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(fallos o ransomware:) Tj
+/F1 10 Tf
+1 0 0 1 54 504 Tm
+(- Respaldos automáticos incrementales diarios con cifrado en reposo y retención de) Tj
+/F1 10 Tf
+1 0 0 1 54 487 Tm
+(30 días.) Tj
+/F1 10 Tf
+1 0 0 1 54 451 Tm
+(- Copias completas mensuales almacenadas de forma inmutable en una región geográfica) Tj
+/F1 10 Tf
+1 0 0 1 54 434 Tm
+(secundaria separada de la región principal.) Tj
+/F1 10 Tf
+1 0 0 1 54 398 Tm
+(- Pruebas reales de restauración ejecutadas al menos una vez cada semestre por el) Tj
+/F1 10 Tf
+1 0 0 1 54 381 Tm
+(equipo de Infraestructura, documentando el tiempo efectivo de recuperación \(RTO\) y) Tj
+/F1 10 Tf
+1 0 0 1 54 364 Tm
+(el punto objetivo de recuperación \(RPO\).) Tj
+/F2 12 Tf
+1 0 0 1 54 307 Tm
+(11. Gestión y Reporte de Incidentes de Seguridad) Tj
+/F1 10 Tf
+1 0 0 1 54 284 Tm
+(Un incidente de seguridad incluye cualquier evento que comprometa o amenace la) Tj
+/F1 10 Tf
+1 0 0 1 54 267 Tm
+(confidencialidad, integridad o disponibilidad: exposición de un token en un) Tj
+/F1 10 Tf
+1 0 0 1 54 250 Tm
+(repositorio público, infección por malware, acceso sospechoso en una cuenta, envío) Tj
+/F1 10 Tf
+1 0 0 1 54 233 Tm
+(erróneo de datos sensibles a un destinatario equivocado o robo de dispositivo.) Tj
+/F1 10 Tf
+1 0 0 1 54 197 Tm
+(Todo incidente debe reportarse en menos de 1 hora al canal #soporte-ti \(severidad) Tj
+/F1 10 Tf
+1 0 0 1 54 180 Tm
+(P1\) y al correo seguridad@andescloud.co. Nuestra política es de no represalia ante) Tj
+/F1 10 Tf
+1 0 0 1 54 163 Tm
+(reportes oportunos y de buena fe; en cambio, ocultar o retrasar deliberadamente un) Tj
+/F1 10 Tf
+1 0 0 1 54 146 Tm
+(reporte constituye una falta grave.) Tj
+/F1 10 Tf
+1 0 0 1 54 110 Tm
+(El flujo de respuesta comprende cinco fases: \(1\) Detección y reporte; \(2\) Contención) Tj
+/F1 10 Tf
+1 0 0 1 54 93 Tm
+(inmediata \(revocar tokens, aislar equipo, bloquear IP\); \(3\) Erradicación de la causa) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1085 >>
+stream
+BT
+/F1 8 Tf
+1 0 0 1 54 808 Tm
+(Política de Seguridad de la Información y Protección de Datos — A) Tj
+/F1 8 Tf
+1 0 0 1 485 38 Tm
+(Página 6 de 6) Tj
+/F1 10 Tf
+1 0 0 1 54 775 Tm
+(raíz; \(4\) Recuperación controlada y validación de integridad; y \(5\) Post-mortem sin) Tj
+/F1 10 Tf
+1 0 0 1 54 758 Tm
+(culpables con plan de acciones preventivas entregado en máximo 5 días hábiles.) Tj
+/F2 12 Tf
+1 0 0 1 54 701 Tm
+(12. Cumplimiento, Excepciones y Revisión) Tj
+/F1 10 Tf
+1 0 0 1 54 678 Tm
+(Cualquier excepción técnica temporal a esta política debe solicitarse por escrito) Tj
+/F1 10 Tf
+1 0 0 1 54 661 Tm
+(ante el equipo de Seguridad indicando justificación de negocio, controles) Tj
+/F1 10 Tf
+1 0 0 1 54 644 Tm
+(compensatorios y fecha de vencimiento \(nunca mayor a 90 días\). Esta política se) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(revisa como mínimo una vez al año o cada vez que ocurra un cambio normativo) Tj
+/F1 10 Tf
+1 0 0 1 54 610 Tm
+(relevante o un incidente mayor.) Tj
+/F1 10 Tf
+1 0 0 1 54 574 Tm
+(Canales de contacto: seguridad@andescloud.co | soporte@andescloud.co | #soporte-ti.) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000157 00000 n 
+0000000254 00000 n 
+0000000356 00000 n 
+0000003391 00000 n 
+0000003527 00000 n 
+0000006782 00000 n 
+0000006918 00000 n 
+0000009833 00000 n 
+0000009970 00000 n 
+0000012945 00000 n 
+0000013083 00000 n 
+0000016260 00000 n 
+0000016398 00000 n 
+0000017535 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+17673
+%%EOF
