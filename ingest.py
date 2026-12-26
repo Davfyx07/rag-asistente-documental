@@ -112,7 +112,11 @@ def indexar_directorio(directorio: Path = config.DOCS_DIR) -> dict[str, int]:
     resumen: dict[str, int] = {}
     for ruta in sorted(directorio.iterdir()):
         if ruta.is_file() and ruta.suffix.lower() in config.ALLOWED_EXTENSIONS:
-            resumen[ruta.name] = indexar_archivo(ruta)
+            try:
+                resumen[ruta.name] = indexar_archivo(ruta)
+            except Exception:
+                logger.exception("No se pudo indexar %s", ruta.name)
+                resumen[ruta.name] = 0
     return resumen
 
 

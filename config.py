@@ -3,15 +3,17 @@ from dotenv import load_dotenv
 from pathlib import Path
 from typing import Final #probando beunas practicas, peude ser eliminado y seguri unsaod el type hints osea VARIBLES: tipo = declaracion normal
 
-load_dotenv()
+BASE_URL = Path(__file__).resolve().parent
+load_dotenv(BASE_URL / ".env")
 
 # Carpeta raíz del proyecto (donde vive este config.py).
 # __file__ es la ruta de config.py; .resolve() la vuelve absoluta; .parent sube a la carpeta.
-BASE_URL = Path(__file__).resolve().parent
+
 
 #----proeedore y modelos----
 # .lower().strip() normaozar lo que escriben, y evitar erreoes con mayusculas o espacios
 LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "ollama").strip().lower()
+EMBED_PROVIDER: str = os.getenv("EMBED_PROVIDER", "ollama").strip().lower()
 EMBED_MODEL: str = os.getenv("EMBED_MODEL", "nomic-embed-text:latest").strip().lower()
 CHAT_MODEL: str = os.getenv("CHAT_MODEL", "qwen2.5:1.5b").strip().lower()
 OLLAMA_URL: str = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434").strip().lower()
