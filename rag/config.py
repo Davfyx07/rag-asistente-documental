@@ -1,13 +1,16 @@
+import logging
 import os
 from dotenv import load_dotenv
 from pathlib import Path
 from typing import Final #probando beunas practicas, peude ser eliminado y seguri unsaod el type hints osea VARIBLES: tipo = declaracion normal
 
-BASE_URL = Path(__file__).resolve().parent
-load_dotenv(BASE_URL / ".env")
+# Raíz del proyecto: config.py vive en rag/, así que subimos dos niveles.
+# __file__ es la ruta de config.py; .resolve() la vuelve absoluta; .parent sube una carpeta.
+BASE_DIR = Path(__file__).resolve().parent.parent
+# load_dotenv devuelve False si no encuentra el archivo: avisamos en vez de fallar en silencio.
+if not load_dotenv(BASE_DIR / ".env"):
+    logging.getLogger(__name__).warning("No se encontró %s; se usan los valores por defecto.", BASE_DIR / ".env")
 
-# Carpeta raíz del proyecto (donde vive este config.py).
-# __file__ es la ruta de config.py; .resolve() la vuelve absoluta; .parent sube a la carpeta.
 
 
 #----proeedore y modelos----
@@ -20,8 +23,8 @@ OLLAMA_URL: str = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434").strip().lowe
 
 #--Rutas y BD vectorais
 # Path para que sea multi OS (Windows, Linux y Mac)
-DOCS_DIR: Path = BASE_URL/ os.getenv("DOCS_DIR", "docs")
-CHROMA_DIR: Path = BASE_URL/ os.getenv("CHROMA_DIR", "chroma_db")
+DOCS_DIR: Path = BASE_DIR / os.getenv("DOCS_DIR", "data/documentos")
+CHROMA_DIR: Path = BASE_DIR / os.getenv("CHROMA_DIR", "data/chroma_db")
 COLLECTION_NAME: str = os.getenv("COLLECTION_NAME", "documentos_internos")
 
 #Parametros de chunking y RAG

@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#111827"
+linkColor = "#1D4ED8"
+borderColor = "#E5E7EB"
+font = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+baseRadius = "10px"
+redColor = "#DC2626"
+greenColor = "#15803D"
+
+[theme.sidebar]
+backgroundColor = "#F9FAFB"
+secondaryBackgroundColor = "#F3F4F6"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Igual que MAX_FILE_SIZE_MB de la API
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false

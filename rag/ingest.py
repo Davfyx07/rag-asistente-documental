@@ -5,9 +5,7 @@ from pathlib import Path
 from docx import Document
 from pypdf import PdfReader
 
-import config
-import llm_provider
-import vector_store
+from rag import config, llm_provider, vector_store
 
 logger = logging.getLogger(__name__)
 

@@ -1,11 +1,10 @@
-import http
 import logging
 
 import ollama
 from google import genai
 from google.genai import types
 
-import config
+from rag import config
 
 logger = logging.getLogger(__name__) #Recirbir o mostrar mensajes de INFO o ERROR
 _cliente_ollama: ollama.Client | None = None #guardar el cliente par poder reutilizar sin crear uno de neuvo

@@ -1,9 +1,7 @@
 import logging
 from typing import Any
 
-import config
-import llm_provider
-import vector_store
+from rag import config, llm_provider, vector_store
 
 logger = logging.getLogger(__name__)
 

@@ -1,7 +1,7 @@
 import logging
 from typing import Any
 import chromadb
-import config
+from rag import config
 
 logger = logging.getLogger(__name__)
 
@@ -111,7 +111,7 @@ def contar_chunks() -> int:
 
 # Prueba rápida aislada (guarda 2 chunks, busca, lista y al final borra la prueba)
 if __name__ == "__main__":
-    import llm_provider
+    from rag import llm_provider
 
     t1 = "Los colaboradores tienen 15 días hábiles de vacaciones pagadas al año."
     t2 = "La prensa francesa usa una proporción de 30 gramos de café por 450 ml de agua."
