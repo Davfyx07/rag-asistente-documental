@@ -1,0 +1,120 @@
+/* Estilos de la interfaz. Los selectores [data-testid] y .st-key-* apuntan al DOM de
+   Streamlit 1.68 (st.container(key=...) genera la clase .st-key-<key>); revisarlos al actualizar Streamlit. */
+
+/* Base */
+::selection { background: #DBEAFE; color: #111827; }
+* { scrollbar-width: thin; scrollbar-color: #D1D5DB transparent; }
+:focus-visible { outline: 2px solid #2563EB !important; outline-offset: 2px; }
+.stMainBlockContainer { max-width: 1320px; padding-top: 2.25rem; padding-bottom: 1.5rem; }
+[data-testid="stSidebarContent"] { padding-top: .5rem; }
+h1, h2, h3, h4, h5 { letter-spacing: -0.01em; }
+.respuesta, .vacio-texto, .sin-info span, .fuente p, .panel-vacio, .panel-de { text-wrap: pretty; }
+
+/* Barra lateral: marca y títulos de sección */
+.marca { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; color: #111827; line-height: 1.2; }
+.marca-sub { font-size: .875rem; color: #4B5563; margin: .15rem 0 .5rem; line-height: 1.4; }
+.seccion { display: flex; align-items: baseline; gap: .4rem; font-size: .9375rem; font-weight: 600; color: #111827; margin: .75rem 0 .1rem; }
+.seccion span { font-size: .8125rem; font-weight: 500; color: #4B5563; font-variant-numeric: tabular-nums; }
+
+/* Lista de documentos: el botón de borrar aparece sobre el conteo al pasar el mouse o con el teclado */
+.st-key-lista_docs { gap: .3rem !important; }
+[class*="st-key-doc_"] { position: relative; gap: .25rem !important; padding: .2rem .45rem; border-radius: 8px; transition: background-color .15s ease-out; }
+[class*="st-key-doc_"] [data-testid="stElementContainer"]:has(button) { position: absolute; right: .3rem; top: 50%; transform: translateY(-50%); }
+[class*="st-key-doc_"]:hover .doc-frag, [class*="st-key-doc_"]:focus-within .doc-frag { visibility: hidden; }
+[class*="st-key-doc_"]:hover, [class*="st-key-doc_"]:focus-within { background: #F3F4F6; }
+[class*="st-key-doc_"] button { color: #6B7280; opacity: 0; transition: opacity .15s ease-out, color .15s ease-out; }
+[class*="st-key-doc_"]:hover button, [class*="st-key-doc_"]:focus-within button { opacity: 1; }
+[class*="st-key-doc_"] button:hover { color: #DC2626; }
+@media (hover: none) { [class*="st-key-doc_"] button { opacity: 1; }
+    [class*="st-key-doc_"] [data-testid="stElementContainer"]:has(button) { position: static; transform: none; }
+    [class*="st-key-doc_"]:hover .doc-frag, [class*="st-key-doc_"]:focus-within .doc-frag { visibility: visible; } }
+[class*="st-key-doc_"] [data-testid="stElementContainer"]:has(.doc-fila) { flex: 1; min-width: 0; }
+[class*="st-key-doc_"] [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
+.doc-fila { display: flex; align-items: center; gap: .55rem; width: 100%; }
+.ext { font-size: .6875rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+       color: #374151; background: #E5E7EB; border-radius: 4px; padding: .1rem .35rem; min-width: 2.9rem; text-align: center; }
+.doc-nombre { font-size: .875rem; color: #111827; line-height: 1.35; flex: 1; min-width: 0; }
+.doc-frag { font-size: .75rem; color: #4B5563; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Estado del servicio */
+.estado { font-size: .8125rem; color: #4B5563; line-height: 1.5; border-top: 1px solid #E5E7EB; padding-top: .9rem; margin-top: .5rem; }
+.estado b { color: #111827; font-weight: 600; }
+.punto { display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; margin-right: .45rem; vertical-align: .05rem; }
+.punto.ok { background: #16A34A; } .punto.caido { background: #DC2626; }
+
+/* Pantalla vacía y error de conexión */
+.vacio-titulo { font-size: 1.875rem; font-weight: 650; letter-spacing: -0.025em; color: #111827; margin: 2.75rem 0 .5rem; line-height: 1.2; }
+.vacio-texto { font-size: 1rem; color: #4B5563; max-width: 34rem; line-height: 1.6; margin-bottom: 1.25rem; }
+
+/* Chat: pregunta del usuario, respuesta, marcadores de cita y aviso sin información */
+[class*="st-key-pregunta_"] { width: fit-content !important; max-width: 85%; margin-left: auto;
+    background: #F3F4F6; border-radius: 16px 16px 4px 16px; padding: .65rem 1rem; }
+[class*="st-key-pregunta_"] [data-testid="stMarkdownContainer"] p { margin: 0 !important; font-size: 1rem; line-height: 1.5; color: #111827; }
+[class*="st-key-pregunta_"] [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
+[data-testid="stButtonGroup"] div:has(> button) { flex-wrap: wrap; overflow: visible; row-gap: .4rem; }
+.respuesta { font-size: 1rem; line-height: 1.7; color: #111827; max-width: 68ch; margin: .25rem 0 .6rem; }
+.respuesta p { margin: 0 0 .6rem; }
+.cita { display: inline; margin-left: .2rem; padding: .1rem .38rem; border-radius: 999px; background: #EFF6FF;
+    color: #1D4ED8 !important; font-size: .6875rem; font-weight: 600; line-height: 1; position: relative; top: -.35em;
+    text-decoration: none !important; font-variant-numeric: tabular-nums; transition: background-color .15s ease-out; }
+.cita + .cita { margin-left: .15rem; }
+a.cita:hover { background: #DBEAFE; }
+.sin-info { display: flex; gap: .75rem; align-items: flex-start; background: #F9FAFB; border: 1px solid #E5E7EB;
+    border-radius: 12px; padding: .85rem 1rem; max-width: 68ch; margin: .25rem 0 .6rem; }
+.sin-info .icono { font-family: 'Material Symbols Rounded'; font-size: 1.25rem; color: #4B5563; line-height: 1.4; }
+.sin-info b { display: block; color: #111827; font-weight: 600; margin-bottom: .15rem; }
+.sin-info span { color: #4B5563; font-size: .9375rem; line-height: 1.55; }
+
+/* Panel de fuentes: columna fija con una tarjeta de evidencia por fragmento */
+[data-testid="stColumn"]:has(.st-key-panel_fuentes) { position: sticky; top: 1.25rem; align-self: flex-start;
+    max-height: calc(100vh - 12rem); overflow-y: auto; padding: 0 .25rem 1.25rem 0; scroll-behavior: smooth; }
+.panel-de { font-size: .8125rem; color: #4B5563; margin: 0 0 .9rem; line-height: 1.45; }
+.panel-vacio { font-size: .875rem; color: #4B5563; line-height: 1.6; border: 1px dashed #D1D5DB; border-radius: 12px; padding: 1rem; }
+.fuente { border: 1px solid #E5E7EB; outline: 1px solid transparent; border-radius: 12px; padding: .85rem 1rem .9rem;
+    margin-bottom: .75rem; background: #FFFFFF; scroll-margin-top: .5rem; transition: border-color .25s ease-out, outline-color .25s ease-out; }
+/* Chip elegido: borde azul fijo. Marcador clicado: la tarjeta destella y se desvanece, así no compiten. */
+.fuente.activa { border-color: #2563EB; outline-color: #2563EB; }
+.fuente:target { animation: destello 1.6s ease-out; }
+@keyframes destello { from { background: #EFF6FF; border-color: #2563EB; } to { background: #FFFFFF; } }
+.fuente-cab { display: flex; align-items: baseline; gap: .5rem; margin-bottom: .6rem; }
+.num { display: inline-flex; align-items: center; justify-content: center; min-width: 1.35rem; height: 1.35rem; border-radius: 999px;
+       background: #EFF6FF; color: #1D4ED8; font-size: .75rem; font-weight: 600; font-variant-numeric: tabular-nums; flex: none; }
+.fuente-doc { font-size: .875rem; font-weight: 600; color: #111827; overflow-wrap: anywhere; }
+.fuente-frag { font-size: .75rem; color: #4B5563; margin-left: auto; white-space: nowrap; }
+.medidor { position: relative; height: .375rem; background: #F3F4F6; border-radius: 999px; margin: .15rem 0 .4rem; }
+.medidor i { position: absolute; inset: 0 auto 0 0; background: #2563EB; border-radius: 999px; }
+.medidor b { position: absolute; top: -.2rem; width: 2px; height: .775rem; background: #111827; border-radius: 1px; }
+.medidor-txt { display: flex; justify-content: space-between; font-size: .75rem; color: #4B5563; font-variant-numeric: tabular-nums; }
+.fuente p { font-size: .8125rem; line-height: 1.6; color: #374151; margin: .6rem 0 0;
+    display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.fuente.activa p, .fuente:target p { display: block; }
+.fuente-movil { display: none; }
+
+/* Chips de fuentes bajo cada respuesta y preguntas sugeridas */
+[data-testid="stButtonGroup"] button[data-variant="pills"] { background: #EFF6FF; color: #1D4ED8; border-color: transparent; }
+[data-testid="stButtonGroup"] button[data-variant="pills"]:hover { background: #DBEAFE; }
+[data-testid="stButtonGroup"] button[data-variant="pills"][aria-checked="true"] { background: #DBEAFE; border-color: #2563EB; color: #1D4ED8 !important; }
+[data-testid="stButtonGroup"] button[data-variant="pills"] p { color: inherit !important; }
+[class*="st-key-sugerida_"] button [data-testid="stMarkdownContainer"], [class*="st-key-sugerida_"] button p {
+    white-space: normal; text-overflow: clip; overflow: visible; text-align: left; }
+/* Mientras llega la primera respuesta, Streamlit deja a la vista los elementos de la ejecución anterior:
+   si ya hay una pregunta en el chat, las sugerencias que queden son de esa ejecución y se ocultan. */
+[data-testid="stColumn"]:has([class*="st-key-pregunta_"]) [class*="st-key-sugerida_"] { display: none; }
+
+/* Accesibilidad: sin transiciones si el sistema lo pide */
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* Subida de archivos: dropzone compacta con el botón en español */
+[data-testid="stFileUploaderDropzoneInstructions"] { display: none; }
+[data-testid="stFileUploaderDropzone"] { padding: .75rem; }
+[data-testid="stFileUploaderDropzone"] button, [data-testid="stFileUploaderDropzone"] button * { font-size: 0 !important; }
+[data-testid="stFileUploaderDropzone"] button [data-testid="stIconMaterial"] { font-size: 1.125rem !important; }
+[data-testid="stFileUploaderDropzone"] button::after { content: "Elegir archivo"; font-size: .875rem; margin-left: .4rem; }
+
+/* Diálogos: la acción destructiva va en rojo */
+.st-key-confirmar_eliminar button { background: #DC2626; border-color: #DC2626; }
+.st-key-confirmar_eliminar button:hover { background: #B91C1C; border-color: #B91C1C; }
+
+/* Celular: se oculta el panel y la fuente elegida aparece bajo su respuesta */
+@media (max-width: 640px) { [data-testid="stColumn"]:has(.st-key-panel_fuentes) { display: none; }
+    .fuente-movil { display: block; margin-top: .6rem; } [class*="st-key-pregunta_"] { max-width: 100%; } }

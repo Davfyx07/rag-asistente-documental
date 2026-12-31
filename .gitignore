@@ -1,22 +1,25 @@
-# Entorno virtual
+# Entorno virtual y secretos
 venv/
 .venv/
-
 .env
-activar.md
-GUIA_ESTUDIO_RAG.md
-actividad/
-# Base de datos vectorial generada localmente
+
+# Datos generados localmente (se reconstruyen con: python -m rag.ingest)
 chroma_db/
 
-# Archivos temporales de Python
+# Python
 __pycache__/
 *.pyc
 .pytest_cache/
 
-# Archivos de sistema/editor
+# Sistema y editor
 .DS_Store
 Thumbs.db
 
-# Estado de la herramienta de diseño
+# Material personal de estudio y notas de trabajo (no forman parte del proyecto)
+actividad/
+activar.md
+GUIA_ESTUDIO_RAG.md
+pruebas.md
+PRODUCT.md
+DESIGN.md
 .impeccable/

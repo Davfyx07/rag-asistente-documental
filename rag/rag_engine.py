@@ -1,3 +1,11 @@
+"""Orquestador del RAG: recibe una pregunta y devuelve una respuesta con sus fuentes.
+
+    R (Retrieval)   la pregunta se convierte en vector y se buscan los fragmentos más cercanos.
+    A (Augmented)   los fragmentos que pasan el umbral se pegan como contexto junto a la pregunta.
+    G (Generation)  el LLM redacta la respuesta usando solo ese contexto.
+
+Prueba con las 3 preguntas de ejemplo:  python -m rag.rag_engine
+"""
 import logging
 from typing import Any
 
@@ -31,53 +39,45 @@ El OKT3 se obtuvo originalmente de ratones [Doc: guia_anticuerpos.pdf | Chunk: 1
 </ejemplo>"""
 
 
-def construir_contexto(fragmento: list[dict[str, Any]]) -> str:
-    bloques = [
-        f"[Doc: {f['fuente']} | Chunk: {f['chunk_id']}]\n{f['texto']}"
-        for f in fragmento
-    ]
-    return "\n\n".join(bloques)
+def construir_contexto(fragmentos: list[dict[str, Any]]) -> str:
+    """Une los fragmentos en un solo texto, cada uno con la etiqueta que el modelo debe citar."""
+    return "\n\n".join(f"[Doc: {f['fuente']} | Chunk: {f['chunk_id']}]\n{f['texto']}" for f in fragmentos)
 
 
 def responder_pregunta(pregunta: str, top_k: int = config.TOP_K) -> dict[str, Any]:
+    """Responde una pregunta con los documentos indexados.
+
+    Devuelve {"pregunta", "respuesta", "fuentes"}. Si ningún fragmento pasa el umbral
+    MAX_DISTANCE, responde SIN_INFORMACION sin llamar al LLM: sin contexto no hay
+    nada en qué basarse, y así tampoco se gasta una llamada.
+    """
     pregunta = pregunta.strip()
     if not pregunta:
-        raise ValueError("La pregunta no puede estar vacia") # se puede validar tamabine con l aparte web bloquenado el boton para solo se habilite con texto, creo. No se si estoy lanzado una pendejada al aire me toca proabar
+        raise ValueError("La pregunta no puede estar vacía.")
 
-    # R (Retrieval) La pregunta se vectoriza con el mismo modelo que los docuemtps
-    vector_pregunta = llm_provider.generar_embedding(pregunta)
-    fragmentos = vector_store.buscar_similares(vector_pregunta, top_k)
-
-    #Fitro solo pasan los fragmetos suficientemente cercanos
+    # R: la pregunta se vectoriza con el mismo modelo que los documentos.
+    fragmentos = vector_store.buscar_similares(llm_provider.generar_embedding(pregunta), top_k)
     relevantes = [f for f in fragmentos if f["distancia"] <= config.MAX_DISTANCE]
-    logger.info(
-        "%d de %d fragmentos pasan el umbral %.2f",
-        len(relevantes), len(fragmentos), config.MAX_DISTANCE,
-    )
-    # Sin contexto relevante no llamamos al LLM
+    logger.info("%d de %d fragmentos pasan el umbral %.2f", len(relevantes), len(fragmentos), config.MAX_DISTANCE)
     if not relevantes:
         return {"pregunta": pregunta, "respuesta": SIN_INFORMACION, "fuentes": []}
 
-    # A (Augmented): contexto + pregunta en el formato que espera el SYSTEM_PROMPT
-    contexto = construir_contexto(relevantes)
-    user_prompt = f"<contexto>\n{contexto}\n</contexto>\n\n<pregunta>\n{pregunta}\n</pregunta>"
+    # A: contexto y pregunta van en etiquetas separadas, el formato que describe SYSTEM_PROMPT.
+    user_prompt = f"<contexto>\n{construir_contexto(relevantes)}\n</contexto>\n\n<pregunta>\n{pregunta}\n</pregunta>"
 
-    # G (Generation)
+    # G: el modelo redacta. Las fuentes salen de Chroma y no del texto del modelo,
+    # así que la evidencia que se muestra es siempre la que de verdad se recuperó.
     respuesta = llm_provider.generar_respuesta(SYSTEM_PROMPT, user_prompt)
-
-    # Las fuentes salen de Chroma, no del texto del LLM: son la evidencia confiable
     return {"pregunta": pregunta, "respuesta": respuesta, "fuentes": relevantes}
 
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s | %(message)s")
-
     preguntas_prueba = [
-        "¿Cuántos días de vacaciones tengo si llevo 5 años en la empresa?",  # responde
+        "¿Cuántos días de vacaciones tengo si llevo 5 años en la empresa?",  # respondible
         "¿Qué velocidad de internet necesito para trabajar remoto y cuánto me pagan de auxilio de internet?",  # parcial
         "¿Se permite llevar mascotas a la oficina?",  # no está en los documentos
     ]
-
     for p in preguntas_prueba:
         r = responder_pregunta(p)
         print(f"\n> {p}\n{r['respuesta']}")

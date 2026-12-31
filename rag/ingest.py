@@ -1,6 +1,12 @@
+"""Ingesta de documentos: extraer texto -> limpiar -> dividir en fragmentos -> embeddings -> ChromaDB.
+
+Uso desde la raíz del proyecto (indexa todo data/documentos/):
+    python -m rag.ingest
+"""
 import logging
 import re
 from pathlib import Path
+from typing import Any
 
 from docx import Document
 from pypdf import PdfReader
@@ -9,100 +15,84 @@ from rag import config, llm_provider, vector_store
 
 logger = logging.getLogger(__name__)
 
+
 def extraer_texto(ruta: Path) -> str:
-    """Lee un archivo .txt, .md, .pdf o .docx y devuelve su texto
-    plano."""
+    """Lee un archivo .txt, .md, .pdf o .docx y devuelve su texto plano."""
     extension = ruta.suffix.lower()
 
     if extension in {".txt", ".md"}:
-        return ruta.read_text(encoding="utf-8")
+        # utf-8-sig también lee archivos guardados con BOM (habitual en el Bloc de notas).
+        return ruta.read_text(encoding="utf-8-sig")
 
     if extension == ".pdf":
-        lector = PdfReader(str(ruta))
-        paginas = [pagina.extract_text() or "" for pagina in lector.pages]
-        return "\n".join(paginas)
+        # extract_text() devuelve None en páginas sin texto (por ejemplo, imágenes escaneadas).
+        return "\n".join(pagina.extract_text() or "" for pagina in PdfReader(ruta).pages)
 
     if extension == ".docx":
-        documento = Document(str(ruta))
-        parrafos = [p.text for p in documento.paragraphs if p.text.strip()]
-        return "\n".join(parrafos)
+        return "\n".join(p.text for p in Document(str(ruta)).paragraphs if p.text.strip())
 
     raise ValueError(f"Formato no soportado: {extension}")
 
+
 def limpiar_texto(texto: str) -> str:
-    """Colapsa saltos de línea y espacios repetidos para generar chunks
-    más limpios."""
+    """Colapsa saltos de línea y espacios repetidos en un solo espacio."""
     return re.sub(r"\s+", " ", texto).strip()
+
 
 def dividir_en_chunks(
     texto: str,
     chunk_size: int = config.CHUNK_SIZE,
-    overlap: int = config.CHUNK_OVERLAP
+    overlap: int = config.CHUNK_OVERLAP,
 ) -> list[str]:
-    """Divide un texto largo en fragmentos con solapamiento (overlap)."""
+    """Divide el texto en fragmentos de chunk_size caracteres que se solapan overlap caracteres.
+
+    El solapamiento evita que una idea que cae justo en un corte quede partida
+    entre dos fragmentos sin que ninguno la contenga completa.
+    """
+    # shortcut: corta por caracteres y puede partir palabras; cambiar a cortes por oración o párrafo si la recuperación lo necesita.
     if chunk_size <= 0:
-        raise ValueError("chunk_size debe ser mayor a 0")
-    if not (0 <= overlap < chunk_size):
+        raise ValueError("chunk_size debe ser mayor que 0.")
+    if not 0 <= overlap < chunk_size:
         raise ValueError("overlap debe ser >= 0 y menor que chunk_size.")
 
     texto = texto.strip()
-    if not texto:
-        return[]
-
-    chunks: list[str] = []
-    inicio = 0
     paso = chunk_size - overlap
+    fragmentos = (texto[inicio : inicio + chunk_size].strip() for inicio in range(0, len(texto), paso))
+    return [f for f in fragmentos if f]
 
-    while inicio < len(texto):
-        fragmento = texto[inicio : inicio + chunk_size].strip()
-        if fragmento:
-            chunks.append(fragmento)
-        inicio += paso
-
-    return chunks
 
 def indexar_archivo(ruta: Path) -> int:
-    """Procesa un solo documento y lo guarda en ChromaDB. Devuelve
-    cuántos chunks guardó."""
-    if not ruta.exists() or not ruta.is_file():
+    """Indexa un documento en ChromaDB y devuelve cuántos fragmentos guardó.
+
+    Si el documento ya estaba indexado, su versión anterior se reemplaza.
+    """
+    if not ruta.is_file():
         raise FileNotFoundError(f"No se encontró el archivo: {ruta}")
 
-    texto_crudo = extraer_texto(ruta)
-    texto_limpio = limpiar_texto(texto_crudo)
-    chunks = dividir_en_chunks(texto_limpio)
-
+    chunks = dividir_en_chunks(limpiar_texto(extraer_texto(ruta)))
     if not chunks:
-        logger.warning("El archivo %s no contiene texto extraíble.",
-        ruta.name)
+        logger.warning("El archivo %s no contiene texto extraíble.", ruta.name)
         return 0
-
-    # Borramos chunks anteriores del mismo archivo para evitar "chunks fantasma"
-    # si el archivo fue reemplazado por una versión más corta.
-
 
     ids: list[str] = []
     embeddings: list[list[float]] = []
-    metadatas: list[dict] = []
-
+    metadatas: list[dict[str, Any]] = []
     for i, chunk in enumerate(chunks):
         ids.append(f"{ruta.name}_chunk_{i}")
         embeddings.append(llm_provider.generar_embedding(chunk))
         metadatas.append({"fuente": ruta.name, "chunk_id": i})
 
+    # La versión anterior se borra solo cuando ya están todos los embeddings nuevos:
+    # si la API falla a mitad de camino, el índice conserva el documento viejo.
+    # Borrarla evita "fragmentos fantasma" si la versión nueva es más corta.
     vector_store.eliminar_fuente(ruta.name)
-    vector_store.guardar_chunks(
-        ids=ids,
-        textos=chunks,
-        embeddings=embeddings,
-        metadatas=metadatas,
-    )
-    logger.info("Indexado %s -> %d chunks", ruta.name, len(chunks))
+    vector_store.guardar_chunks(ids=ids, textos=chunks, embeddings=embeddings, metadatas=metadatas)
+    logger.info("Indexado %s -> %d fragmentos", ruta.name, len(chunks))
     return len(chunks)
 
 
 def indexar_directorio(directorio: Path = config.DOCS_DIR) -> dict[str, int]:
-    """Indexa todos los archivos soportados dentro de la carpeta
-    indicada."""
+    """Indexa todos los archivos soportados de la carpeta; un archivo que falla no detiene a los demás."""
     if not directorio.exists():
         logger.warning("La carpeta %s no existe.", directorio)
         return {}
@@ -124,5 +114,5 @@ if __name__ == "__main__":
     resumen = indexar_directorio()
     print("\nResumen por archivo:")
     for archivo, cantidad in resumen.items():
-        print(f" - {archivo}: {cantidad} chunks")
-    print("Total de chunks en ChromaDB:", vector_store.contar_chunks())
+        print(f" - {archivo}: {cantidad} fragmentos")
+    print("Total de fragmentos en ChromaDB:", vector_store.contar_chunks())
